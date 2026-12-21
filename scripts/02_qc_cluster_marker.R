@@ -25,7 +25,7 @@ seu <- readRDS("results/objects/01_raw_seurat_object.rds")
 # 2. QC visualization before filtering
 pdf(
   file = "figures/figure1/QC_violin_before_filtering.pdf",
-  width = 10,
+  width = 15,
   height = 5
 )
 
